@@ -37,16 +37,6 @@ Check all of them on my [web site](https://cherrybit.studio/games/)!
 
 # Featured Sponsors
 
-Check out these amazing sponsors that support my work!
-
-<table style="background-color: white; border: 1px solid black">
-    <tbody>
-        <tr>
-            <td align="center" style="border: 1px solid black">
-                <a href="https://invertase.io/"><img src="./images/sponsors/invertase.jpeg" width="225"/> <br /> Invertase </a>
-            </td>
-        </tr>
-    </tbody>
-</table>
+Sponsor my work if it is helpful to you, featured sponsors will get a logo call out here!
 
 [Become a featured sponsor!](https://cherrybit.studio/featured-sponsors/)
